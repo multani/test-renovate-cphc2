@@ -1,6 +1,6 @@
 dependencies:
 - name: camunda-load-tests
   repository: https://camunda.github.io/camunda-load-tests-helm/
-  version: 0.1.11
-digest: sha256:f9bb30ec432d69ca7ac551e73888b8c6dccc337718a27794aa3158c713709928
-generated: "2026-07-01T09:35:41.11247855+02:00"
+  version: 0.2.0
+digest: sha256:dc5a6864e48e6b39a6560be36557e4228304821ba4b00aa5e92f953c89665a8f
+generated: "2026-12-05T03:53:53.031636776Z"
